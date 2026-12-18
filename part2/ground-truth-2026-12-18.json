@@ -1,0 +1,42 @@
+{
+  "chain": "base",
+  "chain_id": 8453,
+  "block": 71978160,
+  "captured_utc": "2026-12-18T09:26:46.477114+00:00",
+  "source": "Base public RPC eth_call/eth_getStorageAt",
+  "cases": [
+    {
+      "label": "USDC",
+      "contract": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+      "symbol_onchain": "USDC",
+      "decimals": 6,
+      "total_supply_raw": "4130471987127418",
+      "total_supply_human": 4130471987.127418,
+      "is_eip1967_proxy": false,
+      "implementation": null,
+      "owner_call_result": "0x3abd6f64a422225e61e435bae41db12096106df7"
+    },
+    {
+      "label": "WETH",
+      "contract": "0x4200000000000000000000000000000000000006",
+      "symbol_onchain": "WETH",
+      "decimals": 18,
+      "total_supply_raw": "289589929953011068429487",
+      "total_supply_human": 289589.92995301104,
+      "is_eip1967_proxy": false,
+      "implementation": null,
+      "owner_call_result": null
+    },
+    {
+      "label": "DAI",
+      "contract": "0x50c5725949A6F0c72E6C4a641F24049A917DB0Cb",
+      "symbol_onchain": "DAI",
+      "decimals": 18,
+      "total_supply_raw": "1441998894552929499631567",
+      "total_supply_human": 1441998.8945529296,
+      "is_eip1967_proxy": false,
+      "implementation": null,
+      "owner_call_result": null
+    }
+  ]
+}
