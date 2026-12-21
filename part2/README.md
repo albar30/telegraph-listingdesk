@@ -57,3 +57,11 @@ receipts in `evidence/`).
 Reproduce: `node src/cli.js check --token <contract> --chain base`
 with `TELEGRAPH_TRANSPORT=apikey` and an Anjoman API key; ground truth
 via any Base RPC (symbol/decimals/totalSupply/owner + EIP-1967 slot).
+
+## Batch 2 (2026-12-21) — see BATCH2.md
+Ethereum USDT (70/100; audit holders=1 labelled incorrect, fraud correctly
+low) + Arbitrum ambiguous-identity pair: native USDC 85/100 vs bridged
+USDC.e (on-chain symbol also USDC) 90/100 — ranking inversion, identical
+fraud (12/100) and price answers labelled degenerate. Ground truth in
+ground-truth-batch2-2026-12-21.json (Ethereum block 26677760, Arbitrum
+block 535316463).
