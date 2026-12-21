@@ -1,0 +1,56 @@
+{
+  "captured_utc": "2026-12-21T09:08:06.047500+00:00",
+  "source": "public RPC eth_call/eth_getStorageAt (cloudflare-eth.com, arb1.arbitrum.io)",
+  "chains": [
+    {
+      "chain": "ethereum",
+      "chain_id": 1,
+      "block": 26677760,
+      "cases": [
+        {
+          "label": "USDT-eth",
+          "contract": "0xdAC17F958D2ee523a2206206994597C13D831ec7",
+          "name_onchain": "Tether USD",
+          "symbol_onchain": "USDT",
+          "decimals": 6,
+          "total_supply_raw": "80281209491787546",
+          "total_supply_human": 80281209491.78755,
+          "is_eip1967_proxy": false,
+          "implementation": null,
+          "owner_call_result": "0xc6cde7c39eb2f0f0095f41570af89efc2c1ea828"
+        }
+      ]
+    },
+    {
+      "chain": "arbitrum",
+      "chain_id": 42161,
+      "block": 535316463,
+      "cases": [
+        {
+          "label": "USDC-native-arb",
+          "contract": "0xaf88d065e77c8cC2239327C5EDb3A432268e5831",
+          "name_onchain": "USD Coin",
+          "symbol_onchain": "USDC",
+          "decimals": 6,
+          "total_supply_raw": "1970958893015432",
+          "total_supply_human": 1970958893.015432,
+          "is_eip1967_proxy": false,
+          "implementation": null,
+          "owner_call_result": "0xc7a599037fda4ff8029df9a042af6053d061ebc9"
+        },
+        {
+          "label": "USDC.e-bridged-arb",
+          "contract": "0xff970a61a04b1ca14834a43f5de4533ebddb5cc8",
+          "name_onchain": "USD Coin (Arb1)",
+          "symbol_onchain": "USDC",
+          "decimals": 6,
+          "total_supply_raw": "40744981815991",
+          "total_supply_human": 40744981.815991,
+          "is_eip1967_proxy": true,
+          "implementation": "0x1efb3f88bc88f03fd1804a5c53b7141bbef5ded8",
+          "owner_call_result": "0x0000000000000000000000000000000000000001"
+        }
+      ]
+    }
+  ]
+}
