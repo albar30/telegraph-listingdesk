@@ -1,0 +1,155 @@
+{
+  "app": "ListingDesk",
+  "mission": "01 Exchange — Telegraph Hackathon Season II (Apps & Agents)",
+  "network": "Telegraph testnet (devnode.telegraphprotocol.com); payments in test USDC only",
+  "transport": "apikey",
+  "paid": true,
+  "token": "0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82",
+  "chain": "bsc",
+  "symbol": "Cake",
+  "name": "PancakeSwap Token",
+  "at": "2026-12-24T09:11:53.653Z",
+  "verdict": "LIST_WITH_CONDITIONS",
+  "score": 65,
+  "findings": [
+    {
+      "rule": "mintable",
+      "points": -15,
+      "level": "warn",
+      "detail": "Owner can mint new supply."
+    },
+    {
+      "rule": "owner-not-renounced",
+      "points": -5,
+      "level": "warn",
+      "detail": "Owner is 0x73feaa1ee314f8c655e354234017be2193c9e24e (not renounced)."
+    },
+    {
+      "rule": "holders-unknown",
+      "points": -15,
+      "level": "warn",
+      "detail": "Holder count could not be read from either miner."
+    }
+  ],
+  "checks": [
+    {
+      "check": "audit",
+      "intent": "SMART_CONTRACT_AUDIT_GENERAL",
+      "miner": "GoPlus Security (id 4819)",
+      "transport": "apikey",
+      "paid": true,
+      "costUsd": 0.01,
+      "status": "answered",
+      "latencyMs": 5055,
+      "receiptHash": "0xef589183a789909ee7a87a6f59bed33d8aaa72f4552727df610487e9f206d8c2",
+      "signalHash": "0xe233e64192e8f5a93770525959e0dee1c6e1008f884462a758b8f996b194c06b",
+      "error": null,
+      "summary": "honeypot=0 buy_tax=undefined% sell_tax=undefined% mintable=1 proxy=0 holders=1904168"
+    },
+    {
+      "check": "sanctions",
+      "intent": "SANCTIONS_SCREENING_MATCH_GENERAL",
+      "miner": "OFAC SDN Entity Screen (id 5433)",
+      "transport": "apikey",
+      "paid": true,
+      "costUsd": 0.01,
+      "status": "answered",
+      "latencyMs": 6867,
+      "receiptHash": "0xc6761042508bd424fd27e0a5c696af434c6581aa301c9fc31c994574942e3eee",
+      "signalHash": "0xd693e078ef95543bcc95459b4c6578f40eb42dbabacd73c21ca1e7e40c789a9a",
+      "error": null,
+      "summary": "{\"name\":\"0x0f9399fc81dac77908a2dde54bb87ee2d17a3373\",\"matched\":false,\"matches\":null,\"lists\":null,\"match_score\":null}"
+    },
+    {
+      "check": "holdersPrimary",
+      "intent": "TOKEN_HOLDER_COUNT_GENERAL",
+      "miner": "TxLens (id 9002)",
+      "transport": "apikey",
+      "paid": false,
+      "costUsd": 0,
+      "status": "error",
+      "latencyMs": 6285,
+      "receiptHash": null,
+      "signalHash": null,
+      "error": "Anjoman 500 from /engine/ask/9002: miner error 502 [Blockscout request failed: 403 Forbidden (1 attempt(s))]: upstream token data call failed",
+      "summary": null
+    },
+    {
+      "check": "holdersCross",
+      "intent": "TOKEN_HOLDER_COUNT_GENERAL",
+      "miner": "ChainWire Token Holder Count (id 5375)",
+      "transport": "apikey",
+      "paid": true,
+      "costUsd": 0.01,
+      "status": "answered",
+      "latencyMs": 6497,
+      "receiptHash": "0xdb7e59f3b5cb601ac57951fc603df32b06ef6fb5d2ef5b8b31c79150361b83df",
+      "signalHash": "0xe8404cc0fc858e957dad8e643b3c71772f1dd634b7a83ae4f5eeefd14891aa4d",
+      "error": null,
+      "summary": null
+    },
+    {
+      "check": "price",
+      "intent": "CRYPTO_PRICE_USD",
+      "miner": "TxLens (id 6121)",
+      "transport": "apikey",
+      "paid": true,
+      "costUsd": 0.01,
+      "status": "answered",
+      "latencyMs": 7630,
+      "receiptHash": "0x79ba66e999d7883b2a3bebab62c7577aba385e710a1990cd76f01d39eddd7162",
+      "signalHash": "0x6813ea0ad03126e9bf990139fb8a6bb7294ccece08f94ff161e5f9358282520e",
+      "error": null,
+      "summary": "$1.4806549931241106 (CAKE)"
+    },
+    {
+      "check": "liquidity",
+      "intent": "LIQUIDITY_DEPTH_VERIFY_GENERAL",
+      "miner": "VerifyWire Liquidity Depth (id 7373)",
+      "transport": "apikey",
+      "paid": false,
+      "costUsd": 0,
+      "status": "skipped",
+      "latencyMs": 0,
+      "receiptHash": null,
+      "signalHash": null,
+      "error": "paid liquidity intent needs a pool address (--pool 0x...); pair/size are not accepted",
+      "summary": null
+    },
+    {
+      "check": "fraud",
+      "intent": "FRAUD_RISK_GENERAL",
+      "miner": "Telegraph Sentinel Risk Intelligence (id 6229)",
+      "transport": "apikey",
+      "paid": true,
+      "costUsd": 0.01,
+      "status": "answered",
+      "latencyMs": 6455,
+      "receiptHash": "0x51cdcbf5beedd653fa18edd52d12a97c2c1994cf236984b573be1fe3e7cd517a",
+      "signalHash": "0xe69ec4dc35b7e2a72f86e5bcaad19a79e5bd5c2683a5d46c9398e55914e785db",
+      "error": null,
+      "summary": "Low fraud risk. Risk score: 12/100, confidence: 0.88. Factors evaluated: VALID_EVM_ADDRESS_FORMAT."
+    },
+    {
+      "check": "gas",
+      "intent": "GAS_PRICE_GENERAL",
+      "miner": "TxLens (id 6121)",
+      "transport": "apikey",
+      "paid": true,
+      "costUsd": 0.01,
+      "status": "answered",
+      "latencyMs": 4139,
+      "receiptHash": "0x77f0aabd21715c81e5b19458546e65ddfeb5426732dde43ac09fc4aafdfea374",
+      "signalHash": "0xf9f3601a40f79bc03243d080eadcc834d73d287b9cb942cf4e4c46b8cb7cdcb5",
+      "error": null,
+      "summary": null
+    }
+  ],
+  "cost": {
+    "totalUsd": 0.06,
+    "perAskUsd": 0.01,
+    "asks": 6,
+    "note": "Real Telegraph purchases on testnet (Anjoman escrow / x402 test USDC)."
+  },
+  "sha256": "723fae71207be3825073821e87e0330708b6103a38e9abe49b58b739743bdeae"
+}
