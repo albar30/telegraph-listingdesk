@@ -65,3 +65,13 @@ USDC.e (on-chain symbol also USDC) 90/100 — ranking inversion, identical
 fraud (12/100) and price answers labelled degenerate. Ground truth in
 ground-truth-batch2-2026-12-21.json (Ethereum block 26677760, Arbitrum
 block 535316463).
+
+## Batch 3 (2026-12-24) — see BATCH3.md
+BSC (new chain, block 141189914): USDT 65/100 and USDC 75/100 (both
+18 decimals vs 6 elsewhere; USDC EIP-1967 proxy, audit mintable=undefined),
+WBNB 85/100 (canonical wrapped native treated correctly, cf. WETH 89/100
+fraud in Batch 1), Cake 65/100 (on-chain symbol `Cake`, audit taxes
+undefined). Cross-case: FRAUD_RISK byte-identical 12/100 in 4/4 (degenerate),
+TOKEN_HOLDER_COUNT broken on BSC (primary error 4/4, cross paid but
+unreadable 4/4, holders-unknown -15 on all), sanctions non-responsive 4/4.
+Ground truth in ground-truth-batch3-2026-12-24.json.
