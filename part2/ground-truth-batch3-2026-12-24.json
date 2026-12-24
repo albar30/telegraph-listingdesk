@@ -1,0 +1,61 @@
+{
+  "captured_utc": "2026-12-24T09:07:41.846736+00:00",
+  "source": "public RPC eth_call/eth_getStorageAt (bsc-dataseed1.binance.org)",
+  "chains": [
+    {
+      "chain": "bsc",
+      "chain_id": 56,
+      "block": 141189914,
+      "cases": [
+        {
+          "label": "USDT-bsc",
+          "contract": "0x55d398326f99059fF775485246999027B3197955",
+          "name_onchain": "Tether USD",
+          "symbol_onchain": "USDT",
+          "decimals": 18,
+          "total_supply_raw": "9184991531505759754115733464",
+          "total_supply_human": 9184991531.50576,
+          "is_eip1967_proxy": false,
+          "implementation": null,
+          "owner_call_result": "0xf68a4b64162906eff0ff6ae34e2bb1cd42fef62d"
+        },
+        {
+          "label": "USDC-bsc",
+          "contract": "0x8AC76a51cc950d9822D68b83fE1Ad97B32Cd580d",
+          "name_onchain": "USD Coin",
+          "symbol_onchain": "USDC",
+          "decimals": 18,
+          "total_supply_raw": "1488999877439803986446539541",
+          "total_supply_human": 1488999877.439804,
+          "is_eip1967_proxy": true,
+          "implementation": "0xba5fe23f8a3a24bed3236f05f2fcf35fd0bf0b5c",
+          "owner_call_result": null
+        },
+        {
+          "label": "WBNB-bsc",
+          "contract": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+          "name_onchain": "Wrapped BNB",
+          "symbol_onchain": "WBNB",
+          "decimals": 18,
+          "total_supply_raw": "1523424369968661932798048",
+          "total_supply_human": 1523424.369968662,
+          "is_eip1967_proxy": false,
+          "implementation": null,
+          "owner_call_result": null
+        },
+        {
+          "label": "CAKE-bsc",
+          "contract": "0x0E09FaBB73Bd3Ade0a17ECC321fD13a19e81cE82",
+          "name_onchain": "PancakeSwap Token",
+          "symbol_onchain": "Cake",
+          "decimals": 18,
+          "total_supply_raw": "6156696639751051201610995531",
+          "total_supply_human": 6156696639.751051,
+          "is_eip1967_proxy": false,
+          "implementation": null,
+          "owner_call_result": "0x73feaa1ee314f8c655e354234017be2193c9e24e"
+        }
+      ]
+    }
+  ]
+}
